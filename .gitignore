@@ -1,0 +1,5 @@
+.env
+*.txt
+*.png
+*.bat
+venv
